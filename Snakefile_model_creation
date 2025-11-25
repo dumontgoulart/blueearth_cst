@@ -1,5 +1,8 @@
 import sys
 
+# Force use of cmd.exe instead of PowerShell on Windows to handle paths with spaces
+shell.executable("cmd.exe")
+
 # Get the snake_config file from the command line
 args = sys.argv
 config_path = args[args.index("--configfile") + 1]

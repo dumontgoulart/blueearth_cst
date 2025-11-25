@@ -1,6 +1,9 @@
 import itertools
 import sys
 
+# Force use of cmd.exe instead of PowerShell on Windows to handle paths with spaces
+shell.executable("cmd.exe")
+
 # read path of the config file to give to the weagen scripts
 args = sys.argv
 config_path = args[args.index("--configfile") + 1]
